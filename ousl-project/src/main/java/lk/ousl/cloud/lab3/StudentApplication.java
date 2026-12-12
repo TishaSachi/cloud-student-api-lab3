@@ -45,6 +45,7 @@ class Student {
 
     private String name;
     private String course;
+    private String address;
 
     public Student() {}
 
@@ -71,6 +72,14 @@ class Student {
 
     public void setCourse(String course) {
         this.course = course;
+    }
+
+    public String getAddress() {
+        return address;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
     }
 }
 
